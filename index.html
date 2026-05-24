@@ -6,7 +6,6 @@
   <title>Academia Corpo e Ritmo</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
-  <script src="/_sdk/element_sdk.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
@@ -42,7 +41,6 @@
     .kids { background: rgba(59,130,246,0.15); border-left-color: #3b82f6; }
   </style>
   <style>body { box-sizing: border-box; }</style>
-  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
  </head>
  <body class="h-full bg-dark-900 text-white font-body overflow-auto"><!-- HEADER -->
   <header id="header" class="fixed top-0 left-0 w-full z-50 bg-dark-900/95 backdrop-blur-md border-b border-white/5">
@@ -191,9 +189,7 @@
      <div class="bg-dark-900 border border-white/5 rounded-xl p-5 text-center card-hover fade-in">
       <span class="text-3xl block mb-3">🎵</span><span class="font-semibold text-sm">Ritmos Dance</span>
      </div>
-     <div class="bg-dark-900 border border-white/5 rounded-xl p-5 text-center card-hover fade-in">
-      <span class="text-3xl block mb-3">👵</span><span class="font-semibold text-sm">Melhor Idade</span>
-     </div>
+  
     </div>
    </div>
   </section><!-- GRADE DE AULAS -->
@@ -505,53 +501,6 @@
    </div>
   </footer><!-- WhatsApp Float --> <a href="https://wa.me/5511943242823" target="_blank" rel="noopener noreferrer" class="whatsapp-float bg-green-500 hover:bg-green-600 w-14 h-14 rounded-full flex items-center justify-center shadow-lg shadow-green-500/30"> <i data-lucide="message-circle" class="w-7 h-7 text-white"></i> </a>
   <script>
-    // Element SDK
-    const defaultConfig = {
-      hero_title: 'Seu corpo em movimento. Sua evolução começa aqui.',
-      hero_subtitle: 'Musculação completa, cardio, aulas coletivas e modalidades para todas as idades.',
-      whatsapp_number: '(11) 94324-2823',
-      background_color: '#000000',
-      surface_color: '#1A1A1A',
-      text_color: '#FFFFFF',
-      primary_action_color: '#FF6A00',
-      secondary_action_color: '#22c55e',
-      font_family: 'Oswald',
-      font_size: 16
-    };
-
-    function applyConfig(config) {
-      const title = document.getElementById('heroTitle');
-      const subtitle = document.getElementById('heroSubtitle');
-      const whatsapp = document.getElementById('whatsappDisplay');
-      if (title) title.innerHTML = (config.hero_title || defaultConfig.hero_title).replace(/\./,'.<br><span class="gradient-text">') + '</span>';
-      if (subtitle) subtitle.textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
-      if (whatsapp) whatsapp.textContent = config.whatsapp_number || defaultConfig.whatsapp_number;
-
-      document.body.style.fontFamily = `${config.font_family || defaultConfig.font_family}, Inter, sans-serif`;
-    }
-
-    window.elementSdk.init({
-      defaultConfig,
-      onConfigChange: async (config) => { applyConfig(config); },
-      mapToCapabilities: (config) => ({
-        recolorables: [
-          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
-          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
-          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
-          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
-          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
-        ],
-        borderables: [],
-        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
-        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
-      }),
-      mapToEditPanelValues: (config) => new Map([
-        ['hero_title', config.hero_title || defaultConfig.hero_title],
-        ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
-        ['whatsapp_number', config.whatsapp_number || defaultConfig.whatsapp_number]
-      ])
-    });
-
     // Mobile menu
     document.getElementById('menuBtn').addEventListener('click', () => {
       document.getElementById('mobileMenu').classList.toggle('hidden');
@@ -577,5 +526,5 @@
     // Lucide
     lucide.createIcons();
   </script>
- <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a008305d99edb2b4',t:'MTc3OTU4MjU5Ng=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+ </body>
 </html>
